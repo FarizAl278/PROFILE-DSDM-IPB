@@ -1,3 +1,11 @@
 <x-core.layout>
-        <h1>Ini Konten Home</h1>
+    <x-assets.slider 
+        :images="[
+            'https://www.ipb.ac.id/wp-content/uploads/2023/10/HAN_1973-scaled.jpg',
+            'https://example.com/image2.jpg',
+            'https://example.com/image3.jpg'
+        ]"
+        head_text="Slider Title"
+        sub_text="Slider Description"
+    />
 </x-core.layout>

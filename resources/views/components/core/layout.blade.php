@@ -5,9 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>{{ $title ?? 'DSDM IPB University' }}</title>
+    @vite('resources/css/app.css')
 </head>
-<body>
+<body class="max-w-7xl mx-auto min-h-screen md:mt-28">
     @yield('content')
+    <x-core.navbar/>
     {{ $slot }}
 <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
 
