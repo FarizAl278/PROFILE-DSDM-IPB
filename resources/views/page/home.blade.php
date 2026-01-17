@@ -5,7 +5,7 @@
             'https://example.com/image2.jpg',
             'https://example.com/image3.jpg'
         ]"
-        head_text="Slider Title"
-        sub_text="Slider Description"
+        head_text="Direktorat Sumber Daya Manusia"
+        sub_text="Inspiring Innovation With Integrity"
     />
 </x-core.layout>

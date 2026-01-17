@@ -1,22 +1,22 @@
 <div id="default-carousel" class="relative w-full min-h-screen group" data-carousel="slide">
-    <div class="relative min-h-screen overflow-hidden rounded-base">
+    <div class="relative min-h-screen overflow-hidden ">
         
         <!-- Images with dark overlay -->
         @foreach($images ?? [] as $index => $image)
         <div class="hidden duration-700 ease-in-out" data-carousel-item>
             <img src="{{ $image }}" class="absolute block w-full h-full object-cover" alt="Slide {{ $index + 1 }}">
             <!-- Dark overlay lebih gelap -->
-            <div class="absolute inset-0 bg-black/60 z-10"></div>
+            <div class="absolute inset-0 bg-black/50 backdrop-blur-sm z-10"></div>
         </div>
         @endforeach
 
         <!-- Text Content - Pastikan z-index lebih tinggi -->
-        <div class="absolute inset-0 flex items-center justify-center z-50">
+        <div class="absolute inset-0 flex items-center justify-center z-50 w-full">
             <div class="text-center px-8 max-w-3xl mx-4">
-                <h5 class="mb-3 text-xl md:text-4xl tracking-tight font-semibold text-white" >
+                <h5 class="mb-3 text-xl md:text-5xl tracking-tight font-semibold text-white" >
                     {{ $headText ?? 'Pake headText di sini' }}
                 </h5>
-                <p class="mb-6 text-base text-body sm:text-lg">
+                <p class="mb-6 text-base text-white md:text-4xl">
                     {{ $subText ?? 'Pake subText di sini' }} 
                     @if(isset($brText) && $brText)
                     <br>{{ $brText }}
